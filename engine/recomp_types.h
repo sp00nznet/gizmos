@@ -126,6 +126,8 @@ extern uint32_t g_gs_base;
 #define FS_BASE  g_fs_base
 #define GS_BASE  g_gs_base
 
+/* pcrecomp's lifter marks a register added to a table's address with this (pcrecomp#398). Nothing to do here: the base is added at run time. */
+#define RECOMP_INDEX(r) (r)
 #define MEM8(addr)   (*(volatile uint8_t  *)ADDR(addr))
 #define MEM16(addr)  (*(volatile uint16_t *)ADDR(addr))
 #define MEM32(addr)  (*(volatile uint32_t *)ADDR(addr))
