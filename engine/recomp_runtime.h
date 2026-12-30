@@ -5,9 +5,9 @@
  * Gizmos & Gadgets runtime = the canonical pcrecomp recomp32 contract plus the
  * few things this game needs on top.
  *
- * recomp_types.h is a verbatim copy of pcrecomp/runtime/recomp32/recomp_types.h
- * and MUST stay that way: it is the interface the lifter generates against.
- * Re-sync it whenever the toolkit's lifter changes; game-specific things go here.
+ * recomp_types.h is the toolkit's own, ../tools/runtime/recomp32: the interface
+ * the lifter generates against, so it must come from the same checkout as the
+ * lift. Game-specific things go here.
  */
 
 #include <stdint.h>

@@ -50,7 +50,7 @@ if (-not $vcvars) { Write-Output "no vcvars64.bat found; set `$env:VCVARS"; exit
 
 # /O1 keeps a quarter-million lines inside a couple of minutes; /W0 because
 # mechanically-translated C trips every conversion warning MSVC has.
-$opts = "/nologo /O1 /W0 /bigobj /I engine /I $dir\gen"
+$opts = "/nologo /O1 /W0 /bigobj /I engine /I $dir\gen /I ..\tools\runtime\recomp32"
 if ($Trace) { $opts += " /DRECOMP_TRACE=1" }
 
 # The image has to land at 0x400000, so this exe is linked out of the way and

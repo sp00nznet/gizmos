@@ -48,6 +48,7 @@ uint32_t  g_fs_base  = 0;
 uint32_t  g_gs_base  = 0;
 
 uint32_t g_icall_trace[ICALL_TRACE_SIZE];
+uint32_t g_icall_from[ICALL_TRACE_SIZE];
 uint32_t g_icall_trace_idx;
 uint32_t g_icall_count;
 uint32_t g_cur_func;
